@@ -8,7 +8,7 @@ version = "1.0.0"
 description = "10-layer never-give-up web fetching chain — bypass any anti-bot with auto-escalation"
 readme = "README.md"
 authors = [
-    { name = "Taiyi AGI", email = "taiyi@example.com" },
+    { name = "SAYELF", email = "shanyejingling@gmail.com" },
 ]
 license = { text = "Apache-2.0" }
 requires-python = ">=3.10"
@@ -31,9 +31,9 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/YOUR_USERNAME/hyperfetch"
-Source = "https://github.com/YOUR_USERNAME/hyperfetch"
-Tracker = "https://github.com/YOUR_USERNAME/hyperfetch/issues"
+Homepage = "https://github.com/nicola-king/taiyi-search"
+Source = "https://github.com/nicola-king/taiyi-search"
+Tracker = "https://github.com/nicola-king/taiyi-search/issues"
 
 [project.optional-dependencies]
 full = [
